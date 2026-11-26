@@ -1,0 +1,18 @@
+{
+    "format":  "doctor-release/1",
+    "product":  "Environment Doctor",
+    "version":  "0.1.0",
+    "asset":  "environment-doctor-0.1.0.zip",
+    "size":  122446,
+    "sha256":  "527ed48cc1dbe8082e040706fc3c2ca6e8665ef4a15c6e4885cb17f27e13a3f3",
+    "generatedAt":  "2026-11-27T04:38:43+05:00",
+    "requirements":  {
+                         "os":  "Windows 10 1903+ / Windows 11 x64",
+                         "runtime":  ".NET Framework 4.8",
+                         "admin":  "не требуется"
+                     },
+    "entrypoints":  [
+                        "EnvironmentDoctor.App.exe",
+                        "EnvironmentDoctor.Cli.exe"
+                    ]
+}
